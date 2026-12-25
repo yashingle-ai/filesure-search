@@ -1,0 +1,41 @@
+Company search
+Thank you for applying to FileSure. This is your take-home project: one task, about 3 hours.
+
+FileSure (filesure.in) holds the official records of every Indian company and LLP: master data, directors, financials, filings and the original MCA documents. A small team builds it with the best AI tools available.
+
+Use AI. We expect it. Claude, ChatGPT, Cursor, Copilot, anything you like. We are not testing whether you can work without AI. We are testing how well you work with it: how you prompt it, how you check it, and what you make with it.
+
+There is one task. It takes about 3 hours. Send everything from the Send your work tab by Saturday, 26 December at 11:59 pm India time.
+
+The task: build a company search
+People rarely type a company’s name the way it’s registered. Build a search page over our list of 600 made-up companies that finds the right one anyway. It should:
+
+Find companies by name, old name or company number, even with a spelling mistake
+Show enough to tell two similar companies apart
+Filter by state and status
+Make it clear when nothing matches, and what to try next
+Download the company list (CSV)
+
+Then put the page online on any free host (GitHub Pages, Vercel, Netlify, …).
+
+Design counts as much as the code. Design it as if it were going live on filesure.in tomorrow, for CAs, lawyers and business owners. We will judge:
+
+How clear and pleasant it is to use, the first time, with no instructions
+Layout, typography, spacing and colour
+How it looks and works on a phone as well as on a laptop
+What it shows when the input is empty, wrong, or very long
+What to send
+Live link to the page. It must open for anyone, without signing in.
+Code repository. A public GitHub link, with all your code pushed.
+Your full AI chats. Every conversation you had with AI for this task, unedited. We read them to see how you prompt. For Claude.ai or ChatGPT, share links to the chats. For Claude Code, Cursor or another editor, export the chat history, put the files in your repository and link to that folder.
+A video, 10 minutes or less, with your screen, face and voice. Show the page working, explain one design decision you are proud of, walk through the code, and show at least one place the AI got something wrong and how you caught it.
+Without the AI chats and the video, the project is not reviewed.
+
+The next round: live, with your AI tools
+If we shortlist you, we meet for 30 minutes on a video call. You share your screen, and we ask you to change something in your own page, live, using whatever AI tools you like, while you talk us through it.
+
+What we look at
+Does it work? We’ll search for misspelt names, old names and near-twins.
+Is it well designed? Would a first-time visitor understand it and enjoy it?
+How do you prompt? Clear asks, good context, steering the AI when it goes wrong, not just accepting its first answer.
+Do you understand what you built? Can you explain it simply?
